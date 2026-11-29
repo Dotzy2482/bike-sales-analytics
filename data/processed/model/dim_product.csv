@@ -1,0 +1,131 @@
+Product_Key,Product,Sub_Category,Product_Category
+1,Hitch Rack - 4-Bike,Bike Racks,Accessories
+2,All-Purpose Bike Stand,Bike Stands,Accessories
+3,Mountain Bottle Cage,Bottles and Cages,Accessories
+4,Road Bottle Cage,Bottles and Cages,Accessories
+5,Water Bottle - 30 oz.,Bottles and Cages,Accessories
+6,Bike Wash - Dissolver,Cleaners,Accessories
+7,Fender Set - Mountain,Fenders,Accessories
+8,"Sport-100 Helmet, Black",Helmets,Accessories
+9,"Sport-100 Helmet, Blue",Helmets,Accessories
+10,"Sport-100 Helmet, Red",Helmets,Accessories
+11,Hydration Pack - 70 oz.,Hydration Packs,Accessories
+12,HL Mountain Tire,Tires and Tubes,Accessories
+13,HL Road Tire,Tires and Tubes,Accessories
+14,LL Mountain Tire,Tires and Tubes,Accessories
+15,LL Road Tire,Tires and Tubes,Accessories
+16,ML Mountain Tire,Tires and Tubes,Accessories
+17,ML Road Tire,Tires and Tubes,Accessories
+18,Mountain Tire Tube,Tires and Tubes,Accessories
+19,Patch Kit/8 Patches,Tires and Tubes,Accessories
+20,Road Tire Tube,Tires and Tubes,Accessories
+21,Touring Tire,Tires and Tubes,Accessories
+22,Touring Tire Tube,Tires and Tubes,Accessories
+23,"Mountain-100 Black, 38",Mountain Bikes,Bikes
+24,"Mountain-100 Black, 42",Mountain Bikes,Bikes
+25,"Mountain-100 Black, 44",Mountain Bikes,Bikes
+26,"Mountain-100 Black, 48",Mountain Bikes,Bikes
+27,"Mountain-100 Silver, 38",Mountain Bikes,Bikes
+28,"Mountain-100 Silver, 42",Mountain Bikes,Bikes
+29,"Mountain-100 Silver, 44",Mountain Bikes,Bikes
+30,"Mountain-100 Silver, 48",Mountain Bikes,Bikes
+31,"Mountain-200 Black, 38",Mountain Bikes,Bikes
+32,"Mountain-200 Black, 42",Mountain Bikes,Bikes
+33,"Mountain-200 Black, 46",Mountain Bikes,Bikes
+34,"Mountain-200 Silver, 38",Mountain Bikes,Bikes
+35,"Mountain-200 Silver, 42",Mountain Bikes,Bikes
+36,"Mountain-200 Silver, 46",Mountain Bikes,Bikes
+37,"Mountain-400-W Silver, 38",Mountain Bikes,Bikes
+38,"Mountain-400-W Silver, 40",Mountain Bikes,Bikes
+39,"Mountain-400-W Silver, 42",Mountain Bikes,Bikes
+40,"Mountain-400-W Silver, 46",Mountain Bikes,Bikes
+41,"Mountain-500 Black, 40",Mountain Bikes,Bikes
+42,"Mountain-500 Black, 42",Mountain Bikes,Bikes
+43,"Mountain-500 Black, 44",Mountain Bikes,Bikes
+44,"Mountain-500 Black, 48",Mountain Bikes,Bikes
+45,"Mountain-500 Black, 52",Mountain Bikes,Bikes
+46,"Mountain-500 Silver, 40",Mountain Bikes,Bikes
+47,"Mountain-500 Silver, 42",Mountain Bikes,Bikes
+48,"Mountain-500 Silver, 44",Mountain Bikes,Bikes
+49,"Mountain-500 Silver, 48",Mountain Bikes,Bikes
+50,"Mountain-500 Silver, 52",Mountain Bikes,Bikes
+51,"Road-150 Red, 44",Road Bikes,Bikes
+52,"Road-150 Red, 48",Road Bikes,Bikes
+53,"Road-150 Red, 52",Road Bikes,Bikes
+54,"Road-150 Red, 56",Road Bikes,Bikes
+55,"Road-150 Red, 62",Road Bikes,Bikes
+56,"Road-250 Black, 44",Road Bikes,Bikes
+57,"Road-250 Black, 48",Road Bikes,Bikes
+58,"Road-250 Black, 52",Road Bikes,Bikes
+59,"Road-250 Black, 58",Road Bikes,Bikes
+60,"Road-250 Red, 44",Road Bikes,Bikes
+61,"Road-250 Red, 48",Road Bikes,Bikes
+62,"Road-250 Red, 52",Road Bikes,Bikes
+63,"Road-250 Red, 58",Road Bikes,Bikes
+64,"Road-350-W Yellow, 40",Road Bikes,Bikes
+65,"Road-350-W Yellow, 42",Road Bikes,Bikes
+66,"Road-350-W Yellow, 44",Road Bikes,Bikes
+67,"Road-350-W Yellow, 48",Road Bikes,Bikes
+68,"Road-550-W Yellow, 38",Road Bikes,Bikes
+69,"Road-550-W Yellow, 40",Road Bikes,Bikes
+70,"Road-550-W Yellow, 42",Road Bikes,Bikes
+71,"Road-550-W Yellow, 44",Road Bikes,Bikes
+72,"Road-550-W Yellow, 48",Road Bikes,Bikes
+73,"Road-650 Black, 44",Road Bikes,Bikes
+74,"Road-650 Black, 48",Road Bikes,Bikes
+75,"Road-650 Black, 52",Road Bikes,Bikes
+76,"Road-650 Black, 58",Road Bikes,Bikes
+77,"Road-650 Black, 60",Road Bikes,Bikes
+78,"Road-650 Black, 62",Road Bikes,Bikes
+79,"Road-650 Red, 44",Road Bikes,Bikes
+80,"Road-650 Red, 48",Road Bikes,Bikes
+81,"Road-650 Red, 52",Road Bikes,Bikes
+82,"Road-650 Red, 58",Road Bikes,Bikes
+83,"Road-650 Red, 60",Road Bikes,Bikes
+84,"Road-650 Red, 62",Road Bikes,Bikes
+85,"Road-750 Black, 44",Road Bikes,Bikes
+86,"Road-750 Black, 48",Road Bikes,Bikes
+87,"Road-750 Black, 52",Road Bikes,Bikes
+88,"Road-750 Black, 58",Road Bikes,Bikes
+89,"Touring-1000 Blue, 46",Touring Bikes,Bikes
+90,"Touring-1000 Blue, 50",Touring Bikes,Bikes
+91,"Touring-1000 Blue, 54",Touring Bikes,Bikes
+92,"Touring-1000 Blue, 60",Touring Bikes,Bikes
+93,"Touring-1000 Yellow, 46",Touring Bikes,Bikes
+94,"Touring-1000 Yellow, 50",Touring Bikes,Bikes
+95,"Touring-1000 Yellow, 54",Touring Bikes,Bikes
+96,"Touring-1000 Yellow, 60",Touring Bikes,Bikes
+97,"Touring-2000 Blue, 46",Touring Bikes,Bikes
+98,"Touring-2000 Blue, 50",Touring Bikes,Bikes
+99,"Touring-2000 Blue, 54",Touring Bikes,Bikes
+100,"Touring-2000 Blue, 60",Touring Bikes,Bikes
+101,"Touring-3000 Blue, 44",Touring Bikes,Bikes
+102,"Touring-3000 Blue, 50",Touring Bikes,Bikes
+103,"Touring-3000 Blue, 54",Touring Bikes,Bikes
+104,"Touring-3000 Blue, 58",Touring Bikes,Bikes
+105,"Touring-3000 Blue, 62",Touring Bikes,Bikes
+106,"Touring-3000 Yellow, 44",Touring Bikes,Bikes
+107,"Touring-3000 Yellow, 50",Touring Bikes,Bikes
+108,"Touring-3000 Yellow, 54",Touring Bikes,Bikes
+109,"Touring-3000 Yellow, 58",Touring Bikes,Bikes
+110,"Touring-3000 Yellow, 62",Touring Bikes,Bikes
+111,AWC Logo Cap,Caps,Clothing
+112,"Half-Finger Gloves, L",Gloves,Clothing
+113,"Half-Finger Gloves, M",Gloves,Clothing
+114,"Half-Finger Gloves, S",Gloves,Clothing
+115,"Long-Sleeve Logo Jersey, L",Jerseys,Clothing
+116,"Long-Sleeve Logo Jersey, M",Jerseys,Clothing
+117,"Long-Sleeve Logo Jersey, S",Jerseys,Clothing
+118,"Long-Sleeve Logo Jersey, XL",Jerseys,Clothing
+119,"Short-Sleeve Classic Jersey, L",Jerseys,Clothing
+120,"Short-Sleeve Classic Jersey, M",Jerseys,Clothing
+121,"Short-Sleeve Classic Jersey, S",Jerseys,Clothing
+122,"Short-Sleeve Classic Jersey, XL",Jerseys,Clothing
+123,"Women's Mountain Shorts, L",Shorts,Clothing
+124,"Women's Mountain Shorts, M",Shorts,Clothing
+125,"Women's Mountain Shorts, S",Shorts,Clothing
+126,"Racing Socks, L",Socks,Clothing
+127,"Racing Socks, M",Socks,Clothing
+128,"Classic Vest, L",Vests,Clothing
+129,"Classic Vest, M",Vests,Clothing
+130,"Classic Vest, S",Vests,Clothing

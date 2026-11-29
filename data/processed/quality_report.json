@@ -1,0 +1,96 @@
+{
+  "before": {
+    "rows": 113036,
+    "columns": 18,
+    "exact_duplicates": 1000,
+    "missing_values": {
+      "Date": 0,
+      "Day": 0,
+      "Month": 0,
+      "Year": 0,
+      "Customer_Age": 0,
+      "Age_Group": 0,
+      "Customer_Gender": 0,
+      "Country": 0,
+      "State": 0,
+      "Product_Category": 0,
+      "Sub_Category": 0,
+      "Product": 0,
+      "Order_Quantity": 0,
+      "Unit_Cost": 0,
+      "Unit_Price": 0,
+      "Profit": 0,
+      "Cost": 0,
+      "Revenue": 0
+    },
+    "revenue_ne_price_x_qty": 106467,
+    "revenue_below_price_x_qty": 106467,
+    "revenue_above_price_x_qty": 0,
+    "revenue_to_list_ratio_min": 0.7333,
+    "revenue_to_list_ratio_max": 1.0,
+    "cost_ne_unit_cost_x_qty": 0,
+    "profit_ne_revenue_minus_cost": 0,
+    "day_mismatch": 0,
+    "month_mismatch": 0,
+    "year_mismatch": 0,
+    "age_group_mismatch": 0,
+    "mislabelled_category_rows": 24,
+    "mislabelled_products": 8,
+    "implausible_bike_quantity_rows": 2,
+    "negative_profit_rows": 58,
+    "products_with_several_prices": 0,
+    "first_date": "2011-01-01",
+    "last_date": "2016-07-31",
+    "months_without_sales": [
+      "2014-08",
+      "2014-09",
+      "2014-10",
+      "2014-11",
+      "2014-12"
+    ],
+    "last_sale_by_category": {
+      "Accessories": "2016-07-31",
+      "Bikes": "2016-06-30",
+      "Clothing": "2016-07-31"
+    },
+    "rows_per_year": {
+      "2011": 2677,
+      "2012": 2677,
+      "2013": 24443,
+      "2014": 29398,
+      "2015": 24443,
+      "2016": 29398
+    },
+    "twin_rows": {
+      "2012": {
+        "repeats_year": 2011,
+        "rows": 2677,
+        "rows_with_twin": 2677
+      },
+      "2015": {
+        "repeats_year": 2013,
+        "rows": 24443,
+        "rows_with_twin": 24443
+      },
+      "2016": {
+        "repeats_year": 2014,
+        "rows": 29398,
+        "rows_with_twin": 29398
+      }
+    }
+  },
+  "cleaning_log": {
+    "rows_in": 113036,
+    "dropped_exact_duplicates": 1000,
+    "dropped_implausible_bike_rows": 2,
+    "relabelled_category_rows": 22,
+    "rows_out": 112034
+  },
+  "model_rows": {
+    "fact_sales": 112034,
+    "dim_product": 130,
+    "dim_customer_segment": 8,
+    "dim_geography": 53,
+    "dim_date": 2039
+  }
+}
