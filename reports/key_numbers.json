@@ -1,0 +1,1180 @@
+{
+  "quality": {
+    "rows": 113036,
+    "columns": 18,
+    "exact_duplicates": 1000,
+    "revenue_ne_price_x_qty": 106467,
+    "revenue_below_price_x_qty": 106467,
+    "revenue_above_price_x_qty": 0,
+    "revenue_to_list_ratio_min": 0.7333,
+    "revenue_to_list_ratio_max": 1.0,
+    "cost_ne_unit_cost_x_qty": 0,
+    "profit_ne_revenue_minus_cost": 0,
+    "day_mismatch": 0,
+    "month_mismatch": 0,
+    "year_mismatch": 0,
+    "age_group_mismatch": 0,
+    "mislabelled_category_rows": 24,
+    "mislabelled_products": 8,
+    "implausible_bike_quantity_rows": 2,
+    "negative_profit_rows": 58,
+    "products_with_several_prices": 0,
+    "first_date": "2011-01-01",
+    "last_date": "2016-07-31",
+    "months_without_sales": [
+      "2014-08",
+      "2014-09",
+      "2014-10",
+      "2014-11",
+      "2014-12"
+    ],
+    "missing_values_total": 0,
+    "last_sale_by_category": {
+      "Accessories": "2016-07-31",
+      "Bikes": "2016-06-30",
+      "Clothing": "2016-07-31"
+    },
+    "twin_rows": {
+      "2012": {
+        "repeats_year": 2011,
+        "rows": 2677,
+        "rows_with_twin": 2677
+      },
+      "2015": {
+        "repeats_year": 2013,
+        "rows": 24443,
+        "rows_with_twin": 24443
+      },
+      "2016": {
+        "repeats_year": 2014,
+        "rows": 29398,
+        "rows_with_twin": 29398
+      }
+    }
+  },
+  "iqr_outliers": {
+    "Customer_Age": 534,
+    "Order_Quantity": 0,
+    "Revenue": 14765,
+    "Profit": 10021
+  },
+  "normal_bike_max_qty": 4,
+  "implausible_bike_quantities": [
+    27,
+    29
+  ],
+  "months_without_bike_sales": [
+    "2014-07",
+    "2016-07"
+  ],
+  "cleaning": {
+    "rows_in": 113036,
+    "dropped_exact_duplicates": 1000,
+    "dropped_implausible_bike_rows": 2,
+    "relabelled_category_rows": 22,
+    "rows_out": 112034
+  },
+  "overall": {
+    "orders": 112034,
+    "units": 1333649,
+    "revenue": 84714629,
+    "cost": 52697541,
+    "profit": 32017088,
+    "margin_pct": 37.794048534403665,
+    "gross_sales": 94555084,
+    "discount": 9840455,
+    "discount_pct_of_gross": 10.407113593172843,
+    "first_date": "2011-01-01",
+    "last_date": "2016-07-31",
+    "products": 130,
+    "countries": 6,
+    "states": 53,
+    "revenue_share_outside_europe_pct": 67.0103058587437
+  },
+  "category": {
+    "Bikes": {
+      "Orders": 25794,
+      "Units": 36201,
+      "Gross_Sales": 68827927,
+      "Revenue": 61434484,
+      "Cost": 41034758,
+      "Profit": 20399726,
+      "Margin_Pct": 33.2057,
+      "Discount_Pct": 10.7419,
+      "Units_Share_Pct": 2.7144,
+      "Revenue_Share_Pct": 72.5193,
+      "Profit_Share_Pct": 63.7151
+    },
+    "Accessories": {
+      "Orders": 69316,
+      "Units": 1042780,
+      "Gross_Sales": 16607143,
+      "Revenue": 15022958,
+      "Cost": 6215512,
+      "Profit": 8807446,
+      "Margin_Pct": 58.6266,
+      "Discount_Pct": 9.5392,
+      "Units_Share_Pct": 78.19,
+      "Revenue_Share_Pct": 17.7336,
+      "Profit_Share_Pct": 27.5086
+    },
+    "Clothing": {
+      "Orders": 16924,
+      "Units": 254668,
+      "Gross_Sales": 9120014,
+      "Revenue": 8257187,
+      "Cost": 5447271,
+      "Profit": 2809916,
+      "Margin_Pct": 34.0299,
+      "Discount_Pct": 9.4608,
+      "Units_Share_Pct": 19.0956,
+      "Revenue_Share_Pct": 9.7471,
+      "Profit_Share_Pct": 8.7763
+    }
+  },
+  "sub_category": {
+    "Caps": {
+      "Orders": 4358,
+      "Units": 67316,
+      "Gross_Sales": 605844,
+      "Revenue": 549220,
+      "Cost": 471212,
+      "Profit": 78008,
+      "Margin_Pct": 14.2034,
+      "Discount_Pct": 9.3463,
+      "Units_Share_Pct": 5.0475,
+      "Revenue_Share_Pct": 0.6483,
+      "Profit_Share_Pct": 0.2436
+    },
+    "Jerseys": {
+      "Orders": 6006,
+      "Units": 88095,
+      "Gross_Sales": 4566082,
+      "Revenue": 4112382,
+      "Cost": 3508942,
+      "Profit": 603440,
+      "Margin_Pct": 14.6737,
+      "Discount_Pct": 9.9363,
+      "Units_Share_Pct": 6.6056,
+      "Revenue_Share_Pct": 4.8544,
+      "Profit_Share_Pct": 1.8847
+    },
+    "Road Bikes": {
+      "Orders": 13313,
+      "Units": 19638,
+      "Gross_Sales": 37221813,
+      "Revenue": 33150708,
+      "Cost": 23138077,
+      "Profit": 10012631,
+      "Margin_Pct": 30.2034,
+      "Discount_Pct": 10.9374,
+      "Units_Share_Pct": 1.4725,
+      "Revenue_Share_Pct": 39.1322,
+      "Profit_Share_Pct": 31.2728
+    },
+    "Touring Bikes": {
+      "Orders": 3678,
+      "Units": 4628,
+      "Gross_Sales": 8033951,
+      "Revenue": 7262982,
+      "Cost": 4993688,
+      "Profit": 2269294,
+      "Margin_Pct": 31.2447,
+      "Discount_Pct": 9.5964,
+      "Units_Share_Pct": 0.347,
+      "Revenue_Share_Pct": 8.5735,
+      "Profit_Share_Pct": 7.0878
+    },
+    "Mountain Bikes": {
+      "Orders": 8803,
+      "Units": 11935,
+      "Gross_Sales": 23572163,
+      "Revenue": 21020794,
+      "Cost": 12902993,
+      "Profit": 8117801,
+      "Margin_Pct": 38.618,
+      "Discount_Pct": 10.8237,
+      "Units_Share_Pct": 0.8949,
+      "Revenue_Share_Pct": 24.8137,
+      "Profit_Share_Pct": 25.3546
+    },
+    "Bottles and Cages": {
+      "Orders": 15651,
+      "Units": 238614,
+      "Gross_Sales": 1536227,
+      "Revenue": 1390586,
+      "Cost": 590696,
+      "Profit": 799890,
+      "Margin_Pct": 57.5218,
+      "Discount_Pct": 9.4804,
+      "Units_Share_Pct": 17.8918,
+      "Revenue_Share_Pct": 1.6415,
+      "Profit_Share_Pct": 2.4983
+    },
+    "Hydration Packs": {
+      "Orders": 1332,
+      "Units": 19857,
+      "Gross_Sales": 1092135,
+      "Revenue": 988690,
+      "Cost": 416997,
+      "Profit": 571693,
+      "Margin_Pct": 57.8233,
+      "Discount_Pct": 9.4718,
+      "Units_Share_Pct": 1.4889,
+      "Revenue_Share_Pct": 1.1671,
+      "Profit_Share_Pct": 1.7856
+    },
+    "Cleaners": {
+      "Orders": 1804,
+      "Units": 27579,
+      "Gross_Sales": 220632,
+      "Revenue": 198745,
+      "Cost": 82737,
+      "Profit": 116008,
+      "Margin_Pct": 58.3703,
+      "Discount_Pct": 9.9201,
+      "Units_Share_Pct": 2.0679,
+      "Revenue_Share_Pct": 0.2346,
+      "Profit_Share_Pct": 0.3623
+    },
+    "Tires and Tubes": {
+      "Orders": 33298,
+      "Units": 505889,
+      "Gross_Sales": 5085759,
+      "Revenue": 4598124,
+      "Cost": 1912657,
+      "Profit": 2685467,
+      "Margin_Pct": 58.4035,
+      "Discount_Pct": 9.5882,
+      "Units_Share_Pct": 37.9327,
+      "Revenue_Share_Pct": 5.4278,
+      "Profit_Share_Pct": 8.3876
+    },
+    "Vests": {
+      "Orders": 962,
+      "Units": 14470,
+      "Gross_Sales": 926080,
+      "Revenue": 836920,
+      "Cost": 347280,
+      "Profit": 489640,
+      "Margin_Pct": 58.505,
+      "Discount_Pct": 9.6277,
+      "Units_Share_Pct": 1.085,
+      "Revenue_Share_Pct": 0.9879,
+      "Profit_Share_Pct": 1.5293
+    },
+    "Bike Stands": {
+      "Orders": 451,
+      "Units": 2391,
+      "Gross_Sales": 380169,
+      "Revenue": 341419,
+      "Cost": 141069,
+      "Profit": 200350,
+      "Margin_Pct": 58.6816,
+      "Discount_Pct": 10.1928,
+      "Units_Share_Pct": 0.1793,
+      "Revenue_Share_Pct": 0.403,
+      "Profit_Share_Pct": 0.6258
+    },
+    "Gloves": {
+      "Orders": 2682,
+      "Units": 39941,
+      "Gross_Sales": 958584,
+      "Revenue": 870784,
+      "Cost": 359469,
+      "Profit": 511315,
+      "Margin_Pct": 58.7189,
+      "Discount_Pct": 9.1593,
+      "Units_Share_Pct": 2.9949,
+      "Revenue_Share_Pct": 1.0279,
+      "Profit_Share_Pct": 1.597
+    },
+    "Bike Racks": {
+      "Orders": 596,
+      "Units": 4753,
+      "Gross_Sales": 570360,
+      "Revenue": 519211,
+      "Cost": 213885,
+      "Profit": 305326,
+      "Margin_Pct": 58.8058,
+      "Discount_Pct": 8.9678,
+      "Units_Share_Pct": 0.3564,
+      "Revenue_Share_Pct": 0.6129,
+      "Profit_Share_Pct": 0.9536
+    },
+    "Helmets": {
+      "Orders": 12152,
+      "Units": 181579,
+      "Gross_Sales": 6355265,
+      "Revenue": 5740198,
+      "Cost": 2360527,
+      "Profit": 3379671,
+      "Margin_Pct": 58.8773,
+      "Discount_Pct": 9.6781,
+      "Units_Share_Pct": 13.6152,
+      "Revenue_Share_Pct": 6.7759,
+      "Profit_Share_Pct": 10.5558
+    },
+    "Shorts": {
+      "Orders": 1798,
+      "Units": 27210,
+      "Gross_Sales": 1904700,
+      "Revenue": 1743621,
+      "Cost": 707460,
+      "Profit": 1036161,
+      "Margin_Pct": 59.4258,
+      "Discount_Pct": 8.4569,
+      "Units_Share_Pct": 2.0403,
+      "Revenue_Share_Pct": 2.0582,
+      "Profit_Share_Pct": 3.2363
+    },
+    "Fenders": {
+      "Orders": 4032,
+      "Units": 62118,
+      "Gross_Sales": 1366596,
+      "Revenue": 1245985,
+      "Cost": 496944,
+      "Profit": 749041,
+      "Margin_Pct": 60.1164,
+      "Discount_Pct": 8.8257,
+      "Units_Share_Pct": 4.6577,
+      "Revenue_Share_Pct": 1.4708,
+      "Profit_Share_Pct": 2.3395
+    },
+    "Socks": {
+      "Orders": 1118,
+      "Units": 17636,
+      "Gross_Sales": 158724,
+      "Revenue": 144260,
+      "Cost": 52908,
+      "Profit": 91352,
+      "Margin_Pct": 63.3246,
+      "Discount_Pct": 9.1127,
+      "Units_Share_Pct": 1.3224,
+      "Revenue_Share_Pct": 0.1703,
+      "Profit_Share_Pct": 0.2853
+    }
+  },
+  "top10_products_by_profit": {
+    "Mountain-200 Black, 38": {
+      "Revenue": 3345501,
+      "Profit": 1302237,
+      "Margin_Pct": 38.925,
+      "Units": 1632
+    },
+    "Road-150 Red, 62": {
+      "Revenue": 3810023,
+      "Profit": 1237388,
+      "Margin_Pct": 32.4772,
+      "Units": 1185
+    },
+    "Mountain-200 Silver, 42": {
+      "Revenue": 3070174,
+      "Profit": 1226878,
+      "Margin_Pct": 39.9612,
+      "Units": 1456
+    },
+    "Sport-100 Helmet, Red": {
+      "Revenue": 2018651,
+      "Profit": 1191175,
+      "Margin_Pct": 59.0085,
+      "Units": 63652
+    },
+    "Mountain-200 Silver, 38": {
+      "Revenue": 3011267,
+      "Profit": 1155311,
+      "Margin_Pct": 38.3663,
+      "Units": 1466
+    },
+    "Sport-100 Helmet, Black": {
+      "Revenue": 1947731,
+      "Profit": 1140795,
+      "Margin_Pct": 58.5705,
+      "Units": 62072
+    },
+    "Mountain-200 Black, 46": {
+      "Revenue": 2756837,
+      "Profit": 1075401,
+      "Margin_Pct": 39.0085,
+      "Units": 1343
+    },
+    "Sport-100 Helmet, Blue": {
+      "Revenue": 1773816,
+      "Profit": 1047701,
+      "Margin_Pct": 59.0648,
+      "Units": 55855
+    },
+    "Road-150 Red, 52": {
+      "Revenue": 3152610,
+      "Profit": 1044569,
+      "Margin_Pct": 33.1335,
+      "Units": 971
+    },
+    "Mountain-200 Black, 42": {
+      "Revenue": 2630865,
+      "Profit": 1032061,
+      "Margin_Pct": 39.229,
+      "Units": 1277
+    }
+  },
+  "bottom10_products_by_margin": {
+    "Short-Sleeve Classic Jersey, M": {
+      "Revenue": 426259,
+      "Profit": 43597,
+      "Margin_Pct": 10.2278,
+      "Units": 9111
+    },
+    "Short-Sleeve Classic Jersey, L": {
+      "Revenue": 503179,
+      "Profit": 64909,
+      "Margin_Pct": 12.8998,
+      "Units": 10435
+    },
+    "Short-Sleeve Classic Jersey, XL": {
+      "Revenue": 447079,
+      "Profit": 58873,
+      "Margin_Pct": 13.1684,
+      "Units": 9243
+    },
+    "Short-Sleeve Classic Jersey, S": {
+      "Revenue": 559237,
+      "Profit": 74389,
+      "Margin_Pct": 13.3019,
+      "Units": 11544
+    },
+    "AWC Logo Cap": {
+      "Revenue": 549220,
+      "Profit": 78008,
+      "Margin_Pct": 14.2034,
+      "Units": 67316
+    },
+    "Long-Sleeve Logo Jersey, XL": {
+      "Revenue": 515356,
+      "Profit": 76760,
+      "Margin_Pct": 14.8946,
+      "Units": 11542
+    },
+    "Long-Sleeve Logo Jersey, S": {
+      "Revenue": 493678,
+      "Profit": 79630,
+      "Margin_Pct": 16.1299,
+      "Units": 10896
+    },
+    "Long-Sleeve Logo Jersey, L": {
+      "Revenue": 643544,
+      "Profit": 112342,
+      "Margin_Pct": 17.4568,
+      "Units": 13979
+    },
+    "Long-Sleeve Logo Jersey, M": {
+      "Revenue": 524050,
+      "Profit": 92940,
+      "Margin_Pct": 17.7349,
+      "Units": 11345
+    },
+    "Road-350-W Yellow, 44": {
+      "Revenue": 600001,
+      "Profit": 159220,
+      "Margin_Pct": 26.5366,
+      "Units": 407
+    }
+  },
+  "top10_profit_share_pct": 35.77313464609898,
+  "bottom10_clothing_count": 9,
+  "top10_bike_count": 7,
+  "high_volume_low_margin": {
+    "AWC Logo Cap": {
+      "Units": 67316,
+      "Units_Share_Pct": 5.0475,
+      "Revenue": 549220,
+      "Profit": 78008,
+      "Margin_Pct": 14.2034
+    },
+    "Long-Sleeve Logo Jersey, L": {
+      "Units": 13979,
+      "Units_Share_Pct": 1.0482,
+      "Revenue": 643544,
+      "Profit": 112342,
+      "Margin_Pct": 17.4568
+    },
+    "Short-Sleeve Classic Jersey, S": {
+      "Units": 11544,
+      "Units_Share_Pct": 0.8656,
+      "Revenue": 559237,
+      "Profit": 74389,
+      "Margin_Pct": 13.3019
+    }
+  },
+  "units_rank": {
+    "Long-Sleeve Logo Jersey, L": 21,
+    "Short-Sleeve Classic Jersey, S": 25,
+    "AWC Logo Cap": 4
+  },
+  "country": {
+    "United States": {
+      "Orders": 38840,
+      "Units": 473880,
+      "Gross_Sales": 30599566,
+      "Revenue": 27777098,
+      "Cost": 16779460,
+      "Profit": 10997638,
+      "Margin_Pct": 39.5925,
+      "Discount_Pct": 9.2239,
+      "Units_Share_Pct": 35.5326,
+      "Revenue_Share_Pct": 32.789,
+      "Profit_Share_Pct": 34.3493
+    },
+    "Australia": {
+      "Orders": 23734,
+      "Units": 261171,
+      "Gross_Sales": 25170202,
+      "Revenue": 21084252,
+      "Cost": 14372881,
+      "Profit": 6711371,
+      "Margin_Pct": 31.8312,
+      "Discount_Pct": 16.2333,
+      "Units_Share_Pct": 19.5832,
+      "Revenue_Share_Pct": 24.8886,
+      "Profit_Share_Pct": 20.9618
+    },
+    "United Kingdom": {
+      "Orders": 13486,
+      "Units": 155769,
+      "Gross_Sales": 11016494,
+      "Revenue": 10575628,
+      "Cost": 6191641,
+      "Profit": 4383987,
+      "Margin_Pct": 41.4537,
+      "Discount_Pct": 4.0019,
+      "Units_Share_Pct": 11.6799,
+      "Revenue_Share_Pct": 12.4838,
+      "Profit_Share_Pct": 13.6926
+    },
+    "Germany": {
+      "Orders": 11027,
+      "Units": 124755,
+      "Gross_Sales": 9958420,
+      "Revenue": 8956724,
+      "Cost": 5606733,
+      "Profit": 3349991,
+      "Margin_Pct": 37.402,
+      "Discount_Pct": 10.0588,
+      "Units_Share_Pct": 9.3544,
+      "Revenue_Share_Pct": 10.5728,
+      "Profit_Share_Pct": 10.4631
+    },
+    "France": {
+      "Orders": 10920,
+      "Units": 127872,
+      "Gross_Sales": 9825708,
+      "Revenue": 8414745,
+      "Cost": 5542663,
+      "Profit": 2872082,
+      "Margin_Pct": 34.1315,
+      "Discount_Pct": 14.3599,
+      "Units_Share_Pct": 9.5881,
+      "Revenue_Share_Pct": 9.933,
+      "Profit_Share_Pct": 8.9705
+    },
+    "Canada": {
+      "Orders": 14027,
+      "Units": 190202,
+      "Gross_Sales": 7984694,
+      "Revenue": 7906182,
+      "Cost": 4204163,
+      "Profit": 3702019,
+      "Margin_Pct": 46.8244,
+      "Discount_Pct": 0.9833,
+      "Units_Share_Pct": 14.2618,
+      "Revenue_Share_Pct": 9.3327,
+      "Profit_Share_Pct": 11.5626
+    }
+  },
+  "country_cost_pct_of_list": {
+    "United States": 54.8356,
+    "Australia": 57.1028,
+    "United Kingdom": 56.2034,
+    "Germany": 56.3014,
+    "France": 56.4098,
+    "Canada": 52.6528
+  },
+  "corr_country_discount_margin": -0.9811568469653985,
+  "country_category_mix_pct": {
+    "Australia": {
+      "Accessories": 12.9358,
+      "Bikes": 79.999,
+      "Clothing": 7.0652
+    },
+    "Canada": {
+      "Accessories": 28.6582,
+      "Bikes": 53.915,
+      "Clothing": 17.4268
+    },
+    "France": {
+      "Accessories": 16.3648,
+      "Bikes": 75.0705,
+      "Clothing": 8.5647
+    },
+    "Germany": {
+      "Accessories": 17.1767,
+      "Bikes": 75.7113,
+      "Clothing": 7.1119
+    },
+    "United Kingdom": {
+      "Accessories": 17.6158,
+      "Bikes": 73.7211,
+      "Clothing": 8.6631
+    },
+    "United States": {
+      "Accessories": 18.905,
+      "Bikes": 69.8775,
+      "Clothing": 11.2174
+    }
+  },
+  "top_states": {
+    "California": {
+      "Country": "United States",
+      "Revenue": 17529787,
+      "Profit": 7713675,
+      "Margin_Pct": 44.0032,
+      "Profit_Share_Pct": 24.0924
+    },
+    "England": {
+      "Country": "United Kingdom",
+      "Revenue": 10575628,
+      "Profit": 4383987,
+      "Margin_Pct": 41.4537,
+      "Profit_Share_Pct": 13.6926
+    },
+    "British Columbia": {
+      "Country": "Canada",
+      "Revenue": 7848334,
+      "Profit": 3678071,
+      "Margin_Pct": 46.8644,
+      "Profit_Share_Pct": 11.4878
+    },
+    "New South Wales": {
+      "Country": "Australia",
+      "Revenue": 9125980,
+      "Profit": 3107678,
+      "Margin_Pct": 34.0531,
+      "Profit_Share_Pct": 9.7063
+    },
+    "Washington": {
+      "Country": "United States",
+      "Revenue": 6701258,
+      "Profit": 1986678,
+      "Margin_Pct": 29.6463,
+      "Profit_Share_Pct": 6.2051
+    },
+    "Queensland": {
+      "Country": "Australia",
+      "Revenue": 4943700,
+      "Profit": 1586320,
+      "Margin_Pct": 32.0877,
+      "Profit_Share_Pct": 4.9546
+    },
+    "Victoria": {
+      "Country": "Australia",
+      "Revenue": 5038294,
+      "Profit": 1422829,
+      "Margin_Pct": 28.2403,
+      "Profit_Share_Pct": 4.444
+    },
+    "Oregon": {
+      "Country": "United States",
+      "Revenue": 3435046,
+      "Profit": 1252228,
+      "Margin_Pct": 36.4545,
+      "Profit_Share_Pct": 3.9111
+    },
+    "Hessen": {
+      "Country": "Germany",
+      "Revenue": 2067980,
+      "Profit": 811445,
+      "Margin_Pct": 39.2385,
+      "Profit_Share_Pct": 2.5344
+    },
+    "Nordrhein-Westfalen": {
+      "Country": "Germany",
+      "Revenue": 1803855,
+      "Profit": 647163,
+      "Margin_Pct": 35.8767,
+      "Profit_Share_Pct": 2.0213
+    }
+  },
+  "age_group": {
+    "Youth (<25)": {
+      "Orders": 17660,
+      "Units": 213923,
+      "Gross_Sales": 13158640,
+      "Revenue": 11685489,
+      "Cost": 7326483,
+      "Profit": 4359006,
+      "Margin_Pct": 37.3027,
+      "Discount_Pct": 11.1953,
+      "Units_Share_Pct": 16.0404,
+      "Revenue_Share_Pct": 13.7939,
+      "Profit_Share_Pct": 13.6146
+    },
+    "Young Adults (25-34)": {
+      "Orders": 38299,
+      "Units": 442977,
+      "Gross_Sales": 34104452,
+      "Revenue": 30467032,
+      "Cost": 19152348,
+      "Profit": 11314684,
+      "Margin_Pct": 37.1375,
+      "Discount_Pct": 10.6655,
+      "Units_Share_Pct": 33.2154,
+      "Revenue_Share_Pct": 35.9643,
+      "Profit_Share_Pct": 35.3395
+    },
+    "Adults (35-64)": {
+      "Orders": 55356,
+      "Units": 667042,
+      "Gross_Sales": 46953336,
+      "Revenue": 42255038,
+      "Cost": 26049249,
+      "Profit": 16205789,
+      "Margin_Pct": 38.3523,
+      "Discount_Pct": 10.0063,
+      "Units_Share_Pct": 50.0163,
+      "Revenue_Share_Pct": 49.8793,
+      "Profit_Share_Pct": 50.6161
+    },
+    "Seniors (64+)": {
+      "Orders": 719,
+      "Units": 9707,
+      "Gross_Sales": 338656,
+      "Revenue": 307070,
+      "Cost": 169461,
+      "Profit": 137609,
+      "Margin_Pct": 44.8136,
+      "Discount_Pct": 9.3269,
+      "Units_Share_Pct": 0.7279,
+      "Revenue_Share_Pct": 0.3625,
+      "Profit_Share_Pct": 0.4298
+    }
+  },
+  "gender": {
+    "M": {
+      "Orders": 57811,
+      "Units": 693691,
+      "Gross_Sales": 47975469,
+      "Revenue": 43019940,
+      "Cost": 26644671,
+      "Profit": 16375269,
+      "Margin_Pct": 38.0644,
+      "Discount_Pct": 10.3293,
+      "Units_Share_Pct": 52.0145,
+      "Revenue_Share_Pct": 50.7822,
+      "Profit_Share_Pct": 51.1454
+    },
+    "F": {
+      "Orders": 54223,
+      "Units": 639958,
+      "Gross_Sales": 46579615,
+      "Revenue": 41694689,
+      "Cost": 26052870,
+      "Profit": 15641819,
+      "Margin_Pct": 37.5151,
+      "Discount_Pct": 10.4873,
+      "Units_Share_Pct": 47.9855,
+      "Revenue_Share_Pct": 49.2178,
+      "Profit_Share_Pct": 48.8546
+    }
+  },
+  "age_gender": {
+    "Youth (<25) | F": {
+      "Orders": 8083,
+      "Units": 97129,
+      "Gross_Sales": 6008650,
+      "Revenue": 5329659,
+      "Cost": 3358826,
+      "Profit": 1970833,
+      "Margin_Pct": 36.9786,
+      "Discount_Pct": 11.3002,
+      "Units_Share_Pct": 7.283,
+      "Revenue_Share_Pct": 6.2913,
+      "Profit_Share_Pct": 6.1556
+    },
+    "Youth (<25) | M": {
+      "Orders": 9577,
+      "Units": 116794,
+      "Gross_Sales": 7149990,
+      "Revenue": 6355830,
+      "Cost": 3967657,
+      "Profit": 2388173,
+      "Margin_Pct": 37.5745,
+      "Discount_Pct": 11.1071,
+      "Units_Share_Pct": 8.7575,
+      "Revenue_Share_Pct": 7.5026,
+      "Profit_Share_Pct": 7.4591
+    },
+    "Young Adults (25-34) | F": {
+      "Orders": 18535,
+      "Units": 212477,
+      "Gross_Sales": 16932345,
+      "Revenue": 15075353,
+      "Cost": 9543476,
+      "Profit": 5531877,
+      "Margin_Pct": 36.6948,
+      "Discount_Pct": 10.9671,
+      "Units_Share_Pct": 15.932,
+      "Revenue_Share_Pct": 17.7955,
+      "Profit_Share_Pct": 17.2779
+    },
+    "Young Adults (25-34) | M": {
+      "Orders": 19764,
+      "Units": 230500,
+      "Gross_Sales": 17172107,
+      "Revenue": 15391679,
+      "Cost": 9608872,
+      "Profit": 5782807,
+      "Margin_Pct": 37.571,
+      "Discount_Pct": 10.3681,
+      "Units_Share_Pct": 17.2834,
+      "Revenue_Share_Pct": 18.1689,
+      "Profit_Share_Pct": 18.0616
+    },
+    "Adults (35-64) | F": {
+      "Orders": 27274,
+      "Units": 325891,
+      "Gross_Sales": 23497937,
+      "Revenue": 21159786,
+      "Cost": 13085637,
+      "Profit": 8074149,
+      "Margin_Pct": 38.158,
+      "Discount_Pct": 9.9505,
+      "Units_Share_Pct": 24.436,
+      "Revenue_Share_Pct": 24.9777,
+      "Profit_Share_Pct": 25.2182
+    },
+    "Adults (35-64) | M": {
+      "Orders": 28082,
+      "Units": 341151,
+      "Gross_Sales": 23455399,
+      "Revenue": 21095252,
+      "Cost": 12963612,
+      "Profit": 8131640,
+      "Margin_Pct": 38.5473,
+      "Discount_Pct": 10.0623,
+      "Units_Share_Pct": 25.5803,
+      "Revenue_Share_Pct": 24.9015,
+      "Profit_Share_Pct": 25.3978
+    },
+    "Seniors (64+) | F": {
+      "Orders": 331,
+      "Units": 4461,
+      "Gross_Sales": 140683,
+      "Revenue": 129891,
+      "Cost": 64931,
+      "Profit": 64960,
+      "Margin_Pct": 50.0112,
+      "Discount_Pct": 7.6711,
+      "Units_Share_Pct": 0.3345,
+      "Revenue_Share_Pct": 0.1533,
+      "Profit_Share_Pct": 0.2029
+    },
+    "Seniors (64+) | M": {
+      "Orders": 388,
+      "Units": 5246,
+      "Gross_Sales": 197973,
+      "Revenue": 177179,
+      "Cost": 104530,
+      "Profit": 72649,
+      "Margin_Pct": 41.0032,
+      "Discount_Pct": 10.5035,
+      "Units_Share_Pct": 0.3934,
+      "Revenue_Share_Pct": 0.2091,
+      "Profit_Share_Pct": 0.2269
+    }
+  },
+  "adults_25_64_revenue_share_pct": 85.84357962542691,
+  "mean_revenue_per_order_by_age": {
+    "Youth (<25)": 661.6925,
+    "Young Adults (25-34)": 795.5046,
+    "Adults (35-64)": 763.3326,
+    "Seniors (64+)": 427.0793
+  },
+  "age_category_mix_pct": {
+    "Youth (<25)": {
+      "Accessories": 18.2264,
+      "Bikes": 71.6697,
+      "Clothing": 10.1039
+    },
+    "Young Adults (25-34)": {
+      "Accessories": 16.3111,
+      "Bikes": 74.6974,
+      "Clothing": 8.9915
+    },
+    "Adults (35-64)": {
+      "Accessories": 18.4589,
+      "Bikes": 71.3912,
+      "Clothing": 10.1499
+    },
+    "Seniors (64+)": {
+      "Accessories": 40.3107,
+      "Bikes": 43.9831,
+      "Clothing": 15.7062
+    }
+  },
+  "first_sale_by_category": {
+    "Accessories": "2013-07-01",
+    "Bikes": "2011-01-01",
+    "Clothing": "2013-07-01"
+  },
+  "full_years": [
+    2011,
+    2012,
+    2013,
+    2015
+  ],
+  "last_month_of_last_year": 6,
+  "jan_to_last_month_by_year": {
+    "2011": {
+      "Orders": 1188,
+      "Revenue": 4101749,
+      "Profit": 1315987,
+      "Margin_Pct": 32.0836
+    },
+    "2012": {
+      "Orders": 1186,
+      "Revenue": 4218426,
+      "Profit": 1354934,
+      "Margin_Pct": 32.1194
+    },
+    "2013": {
+      "Orders": 1720,
+      "Revenue": 2964748,
+      "Profit": 976196,
+      "Margin_Pct": 32.9268
+    },
+    "2014": {
+      "Orders": 27072,
+      "Revenue": 13524427,
+      "Profit": 5555688,
+      "Margin_Pct": 41.0789
+    },
+    "2015": {
+      "Orders": 1728,
+      "Revenue": 4461403,
+      "Profit": 1465144,
+      "Margin_Pct": 32.8404
+    },
+    "2016": {
+      "Orders": 27081,
+      "Revenue": 17139365,
+      "Profit": 6748484,
+      "Margin_Pct": 39.3742
+    }
+  },
+  "yearly": {
+    "2011": {
+      "Orders": 2671,
+      "Revenue": 8951966,
+      "Profit": 2877185,
+      "Margin_Pct": 32.1403
+    },
+    "2012": {
+      "Orders": 2664,
+      "Revenue": 9133795,
+      "Profit": 2938519,
+      "Margin_Pct": 32.1719
+    },
+    "2013": {
+      "Orders": 24223,
+      "Revenue": 15063258,
+      "Profit": 5898377,
+      "Margin_Pct": 39.1574
+    },
+    "2014": {
+      "Orders": 29122,
+      "Revenue": 14040192,
+      "Profit": 5818522,
+      "Margin_Pct": 41.4419
+    },
+    "2015": {
+      "Orders": 24226,
+      "Revenue": 19887629,
+      "Profit": 7482265,
+      "Margin_Pct": 37.6227
+    },
+    "2016": {
+      "Orders": 29128,
+      "Revenue": 17637789,
+      "Profit": 7002220,
+      "Margin_Pct": 39.7001
+    }
+  },
+  "same_period_growth_2014_vs_2013_pct": 356.17458886893587,
+  "seasonality_share_pct": {
+    "2011 (bikes only)": {
+      "1": 7.5424,
+      "2": 7.0954,
+      "3": 7.8539,
+      "4": 7.8059,
+      "5": 8.2053,
+      "6": 7.3166,
+      "7": 9.855,
+      "8": 9.8307,
+      "9": 7.6604,
+      "10": 7.7854,
+      "11": 6.3963,
+      "12": 12.6527
+    },
+    "Jul 2013 - Jun 2014 (full range)": {
+      "1": 7.7729,
+      "2": 7.5495,
+      "3": 8.1654,
+      "4": 8.543,
+      "5": 10.001,
+      "6": 10.7506,
+      "7": 4.5319,
+      "8": 6.8357,
+      "9": 7.732,
+      "10": 7.9018,
+      "11": 8.6324,
+      "12": 11.5836
+    }
+  },
+  "seasonality_best_month": {
+    "2011 (bikes only)": 12,
+    "Jul 2013 - Jun 2014 (full range)": 12
+  },
+  "correlations": {
+    "age_vs_revenue": {
+      "pearson": -0.010570959679197453,
+      "spearman": 0.019495772586921433
+    },
+    "quantity_vs_profit": {
+      "pearson": -0.24186520050103902,
+      "spearman": -0.12590402135470907
+    },
+    "quantity_vs_profit_by_category_pearson": {
+      "Accessories": 0.4044483896726878,
+      "Bikes": 0.5843760300897166,
+      "Clothing": 0.4053667818762366
+    }
+  },
+  "forecast": {
+    "train_start": "2011-01",
+    "train_end": "2013-12",
+    "test_start": "2014-01",
+    "test_end": "2014-06",
+    "train_months": 24,
+    "test_months": 6,
+    "scores": {
+      "month_effect_model": {
+        "mae": 824936.6805584339,
+        "mape_pct": 35.91068359588659
+      },
+      "naive_last_month": {
+        "mae": 713984.8333333334,
+        "mape_pct": 33.914220465067785
+      },
+      "expanded_period_mean": {
+        "mae": 273251.05555555556,
+        "mape_pct": 10.85023112691082
+      }
+    },
+    "test_actual": {
+      "2014-01": 1991633.0,
+      "2014-02": 1934409.0,
+      "2014-03": 2092223.0,
+      "2014-04": 2188979.0,
+      "2014-05": 2562557.0,
+      "2014-06": 2754626.0
+    },
+    "test_predicted": {
+      "2014-01": 1321636.3858156265,
+      "2014-02": 1364802.9283828274,
+      "2014-03": 1409717.9337287243,
+      "2014-04": 1414108.1121589385,
+      "2014-05": 1613962.5806274824,
+      "2014-06": 1450578.9759357974
+    }
+  },
+  "sensitivity": {
+    "original_rows": 56016,
+    "rank_same": {
+      "Product_Category": true,
+      "Country": true,
+      "Age_Group": true
+    },
+    "original_years": {
+      "Product_Category": {
+        "Bikes": {
+          "Revenue_Share_Pct": 68.9415,
+          "Profit_Share_Pct": 59.58,
+          "Margin_Pct": 33.1421
+        },
+        "Accessories": {
+          "Revenue_Share_Pct": 20.0472,
+          "Profit_Share_Pct": 30.646,
+          "Margin_Pct": 58.6246
+        },
+        "Clothing": {
+          "Revenue_Share_Pct": 11.0113,
+          "Profit_Share_Pct": 9.7741,
+          "Margin_Pct": 34.0405
+        }
+      },
+      "Country": {
+        "United States": {
+          "Revenue_Share_Pct": 33.1402,
+          "Profit_Share_Pct": 34.6532,
+          "Margin_Pct": 40.1005
+        },
+        "Australia": {
+          "Revenue_Share_Pct": 24.5197,
+          "Profit_Share_Pct": 20.6442,
+          "Margin_Pct": 32.2881
+        },
+        "United Kingdom": {
+          "Revenue_Share_Pct": 12.2544,
+          "Profit_Share_Pct": 13.4147,
+          "Margin_Pct": 41.9805
+        },
+        "Germany": {
+          "Revenue_Share_Pct": 10.4487,
+          "Profit_Share_Pct": 10.3144,
+          "Margin_Pct": 37.8568
+        },
+        "France": {
+          "Revenue_Share_Pct": 9.935,
+          "Profit_Share_Pct": 8.9768,
+          "Margin_Pct": 34.6511
+        },
+        "Canada": {
+          "Revenue_Share_Pct": 9.702,
+          "Profit_Share_Pct": 11.9967,
+          "Margin_Pct": 47.4196
+        }
+      },
+      "Age_Group": {
+        "Adults (35-64)": {
+          "Revenue_Share_Pct": 49.6763,
+          "Profit_Share_Pct": 50.4997,
+          "Margin_Pct": 38.9852
+        },
+        "Young Adults (25-34)": {
+          "Revenue_Share_Pct": 35.9167,
+          "Profit_Share_Pct": 35.2134,
+          "Margin_Pct": 37.5986
+        },
+        "Youth (<25)": {
+          "Revenue_Share_Pct": 14.0244,
+          "Profit_Share_Pct": 13.8286,
+          "Margin_Pct": 37.8141
+        },
+        "Seniors (64+)": {
+          "Revenue_Share_Pct": 0.3825,
+          "Profit_Share_Pct": 0.4583,
+          "Margin_Pct": 45.9479
+        }
+      }
+    }
+  }
+}
