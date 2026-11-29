@@ -1,0 +1,57 @@
+// DAX measures for bike_sales_dashboard.pbix
+// Create them in the fact_sales table (Modeling > New measure) and set the format given in each comment.
+
+// Format: Currency, 0 decimals
+Total Revenue = SUM ( fact_sales[Revenue] )
+
+// Format: Currency, 0 decimals
+Total Cost = SUM ( fact_sales[Cost] )
+
+// Format: Currency, 0 decimals
+Total Profit = SUM ( fact_sales[Profit] )
+
+// Format: Percentage, 1 decimal
+Profit Margin % = DIVIDE ( [Total Profit], [Total Revenue] )
+
+// Format: Whole number, thousands separator
+Orders = COUNTROWS ( fact_sales )
+
+// Format: Whole number, thousands separator
+Units Sold = SUM ( fact_sales[Order_Quantity] )
+
+// List value before discount. Format: Currency, 0 decimals
+Gross Sales = SUM ( fact_sales[Gross_Sales] )
+
+// Share of list value given away as discount. Format: Percentage, 1 decimal
+Discount % = DIVIDE ( [Gross Sales] - [Total Revenue], [Gross Sales] )
+
+// Format: Currency, 2 decimals
+Avg Revenue per Order = DIVIDE ( [Total Revenue], [Orders] )
+
+// Share of the revenue currently visible after slicers. Format: Percentage, 1 decimal
+Revenue Share % =
+DIVIDE (
+    [Total Revenue],
+    CALCULATE ( [Total Revenue], ALLSELECTED ( fact_sales ) )
+)
+
+// Share of the profit currently visible after slicers. Format: Percentage, 1 decimal
+Profit Share % =
+DIVIDE (
+    [Total Profit],
+    CALCULATE ( [Total Profit], ALLSELECTED ( fact_sales ) )
+)
+
+// 2012, 2015 and 2016 repeat earlier rows (see the report). Use these for trend visuals.
+// Format: Currency, 0 decimals
+Revenue (Original Years) =
+CALCULATE ( [Total Revenue], dim_date[Is_Repeated_Period] = FALSE () )
+
+// Format: Currency, 0 decimals
+Profit (Original Years) =
+CALCULATE ( [Total Profit], dim_date[Is_Repeated_Period] = FALSE () )
+
+// January to June only, because June is the last complete month of 2014 and 2016.
+// Format: Currency, 0 decimals
+Revenue Jan-Jun =
+CALCULATE ( [Total Revenue], dim_date[Month_Number] <= 6 )
