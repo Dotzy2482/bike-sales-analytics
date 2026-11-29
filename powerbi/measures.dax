@@ -55,3 +55,12 @@ CALCULATE ( [Total Profit], dim_date[Is_Repeated_Period] = FALSE () )
 // Format: Currency, 0 decimals
 Revenue Jan-Jun =
 CALCULATE ( [Total Revenue], dim_date[Month_Number] <= 6 )
+
+// Used by the "Profit by age group and gender" chart (one series per gender).
+// Format: Currency, 0 decimals
+Profit Female =
+CALCULATE ( [Total Profit], dim_customer_segment[Customer_Gender] = "F" )
+
+// Format: Currency, 0 decimals
+Profit Male =
+CALCULATE ( [Total Profit], dim_customer_segment[Customer_Gender] = "M" )

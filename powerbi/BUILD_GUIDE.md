@@ -1,6 +1,15 @@
 # Power BI dashboard: build guide
 
-These steps rebuild `bike_sales_dashboard.pbix` from the processed data. It takes about 45 minutes in Power BI Desktop (Windows, free version).
+The dashboard was built in the Power BI service (app.powerbi.com) with my university account, as the report "Bike Sales Dashboard" in My workspace. A PDF export is in `powerbi/bike_sales_dashboard.pdf` and a screenshot in `reports/figures/16_powerbi_dashboard.png`. "Publish to web" is turned off by the university administrator, so there is no public link (see the end of this guide for options).
+
+## What I did in the Power BI service
+
+1. Uploaded `data/processed/model/bike_sales_flat.xlsx` (one sheet, same rows as `sales_clean.csv`) to OneDrive.
+2. Power BI > Create > Excel > Link to file (OneDrive) > sheet `sales` > Transform data. In Power Query I changed `Date` to the Date type and kept `Year_Month` as a date (first day of each month). Create report, semantic model name `Bike Sales Model`.
+3. Opened the semantic model, switched to Editing, and added the measures in DAX query view with `DEFINE MEASURE ...` and "Update model with changes" (same measures as `measures.dax`, written for the single table `sales`). Set `Profit Margin %` and `Discount %` to format `0.0%`, and sorted `Age_Group` by `Age_Group_Order`.
+4. In the report: imported `bike_sales_theme.json` (Design > Import theme), set the page to 16:9 (1280 x 720) and added the visuals listed in section 5 below. The DAX totals matched the Python results exactly (revenue 84,714,629, profit 32,017,088, orders 112,034).
+
+The rest of this guide rebuilds the same dashboard in Power BI Desktop from the star schema, which takes about 45 minutes (Windows, free version).
 
 Files used:
 
@@ -84,7 +93,7 @@ Check: with no slicer selected the cards must show Total Revenue 84,714,629, Tot
 1. **File > Save as** > `powerbi/bike_sales_dashboard.pbix`.
 2. **Home > Publish** > choose *My workspace* (needs a work or school Microsoft account).
 3. In the Power BI service open the report > **File > Embed report > Publish to web (public)**. This creates the public link for the report.
-   - Many university tenants disable *Publish to web*. If the option is greyed out or blocked, use one of these instead:
+   - On the Piri Reis University account this option is disabled ("ask your administrator to allow creating embed codes"). Use one of these instead:
      - share the report inside the university with **Share** (only people with a university account can open it), or
      - rebuild the same views in **Tableau Public** (free) from `data/processed/model/*.csv`, which always gives a public link, or
      - export the page with **File > Export > PDF** and add it to the GitHub repo.

@@ -225,8 +225,25 @@ def save_outputs(df: pd.DataFrame, model: dict[str, pd.DataFrame], report: dict)
     with pd.ExcelWriter(MODEL_DIR / "bike_sales_model.xlsx") as writer:
         for name, table in model.items():
             table.to_excel(writer, sheet_name=name, index=False)
+    with pd.ExcelWriter(MODEL_DIR / "bike_sales_flat.xlsx") as writer:
+        flat_table(df).to_excel(writer, sheet_name="sales", index=False)
     with open(PROCESSED_DIR / "quality_report.json", "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2)
+
+
+def flat_table(df: pd.DataFrame) -> pd.DataFrame:
+    """One-sheet version for the Power BI service, which imports a single Excel table more easily."""
+    flat = df.copy()
+    flat["Month_Number"] = flat["Date"].dt.month
+    flat["Year_Month"] = flat["Date"].dt.strftime("%Y-%m")
+    flat["Age_Group_Order"] = flat["Age_Group"].map(AGE_GROUPS.index).astype(int) + 1
+    columns = [
+        "Date", "Year", "Month_Number", "Year_Month", "Customer_Age", "Age_Group",
+        "Age_Group_Order", "Customer_Gender", "Country", "State", "Product_Category",
+        "Sub_Category", "Product", "Order_Quantity", "Gross_Sales", "Revenue", "Cost",
+        "Profit", "Is_Repeated_Period",
+    ]  # fmt: skip
+    return flat[columns]
 
 
 def main() -> None:

@@ -7,7 +7,9 @@ I clean the Kaggle "Bike Sales in Europe" dataset with Python, analyse revenue, 
 - Dataset: [Bike Sales in Europe](https://www.kaggle.com/datasets/sadiqshah/bike-sales-in-europe) by Sadiq Shah on Kaggle, file `Sales.csv` (113,036 rows, 18 columns). The licence on Kaggle is listed as "Unknown"; the copy in `data/raw/` is only here so the project can be reproduced for the course.
 - Report: [reports/Project_Report_Sarp_Kaya.pdf](reports/Project_Report_Sarp_Kaya.pdf)
 - Slides: [reports/presentation.pptx](reports/presentation.pptx)
-- Power BI dashboard: link will be added after publishing (build steps in [powerbi/BUILD_GUIDE.md](powerbi/BUILD_GUIDE.md))
+- Power BI dashboard: built in the Power BI service; "Publish to web" is disabled on the university account, so it is shared as a [PDF export](powerbi/bike_sales_dashboard.pdf) (build steps in [powerbi/BUILD_GUIDE.md](powerbi/BUILD_GUIDE.md))
+
+![Power BI dashboard](reports/figures/16_powerbi_dashboard.png)
 
 ## How to run
 
@@ -34,7 +36,7 @@ src/clean.py            data quality checks, cleaning, star schema
 src/analysis.py         aggregation, correlation and forecast helpers
 src/plots.py            chart style and palette
 notebooks/analysis.ipynb  the full analysis with explanations
-powerbi/                DAX measures, theme, build guide
+powerbi/                DAX measures, theme, build guide, dashboard PDF export
 reports/                report (docx + pdf), slides, figures, key_numbers.json
 tests/check_numbers.py  cross-check of all written numbers
 ```
