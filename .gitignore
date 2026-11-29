@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.ruff_cache/
+
+# Office and Power BI lock / temp files
+~$*
+*.pbix.lock
+*.tmp
+
+.DS_Store
+Thumbs.db
