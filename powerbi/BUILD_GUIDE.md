@@ -1,6 +1,6 @@
 # Power BI dashboard: build guide
 
-The dashboard was built in the Power BI service (app.powerbi.com) with my university account, as the report "Bike Sales Dashboard" in My workspace. A PDF export is in `powerbi/bike_sales_dashboard.pdf` and a screenshot in `reports/figures/16_powerbi_dashboard.png`. "Publish to web" is turned off by the university administrator, so there is no public link (see the end of this guide for options).
+The dashboard was built in the Power BI service (app.powerbi.com) with my university account, as the report "Bike Sales Dashboard" in My workspace. The report has two pages, Overview and World Map. A PDF export of both pages is in `powerbi/bike_sales_dashboard.pdf`, and the pages are also saved as `reports/figures/16_powerbi_dashboard.png` and `reports/figures/17_powerbi_world_map.png`. "Publish to web" is turned off by the university administrator, so there is no public link (see the end of this guide for options).
 
 ## What I did in the Power BI service
 
@@ -8,6 +8,20 @@ The dashboard was built in the Power BI service (app.powerbi.com) with my univer
 2. Power BI > Create > Excel > Link to file (OneDrive) > sheet `sales` > Transform data. In Power Query I changed `Date` to the Date type and kept `Year_Month` as a date (first day of each month). Create report, semantic model name `Bike Sales Model`.
 3. Opened the semantic model, switched to Editing, and added the measures in DAX query view with `DEFINE MEASURE ...` and "Update model with changes" (same measures as `measures.dax`, written for the single table `sales`). Set `Profit Margin %` and `Discount %` to format `0.0%`, and sorted `Age_Group` by `Age_Group_Order`.
 4. In the report: imported `bike_sales_theme.json` (Design > Import theme), set the page to 16:9 (1280 x 720) and added the visuals listed in section 5 below. The DAX totals matched the Python results exactly (revenue 84,714,629, profit 32,017,088, orders 112,034).
+5. Added a second page, **World Map** (canvas 1920 x 1080), described below.
+
+### World Map page (Power BI service)
+
+The Filled map visual is not available on the university tenant, so the page uses **Azure Maps** (Azure Haritalar in the Turkish interface). Fields were added by ticking them in the Data pane.
+
+| Visual | Fields and settings | Position (x, y, width, height) |
+|---|---|---|
+| Text box | "Bike Sales Analytics: World Map", bold | 20, 15, 1180, 80 |
+| Azure Maps (bubble layer) | Location: `Country`; Size: `Total Revenue`; Tooltips: `Total Profit`, `Profit Margin %`; location labels on; title "Revenue by country on the world map (bubble size = revenue, USD)" | 20, 109, 1180, 950 |
+| Table | `Country`, `Total Revenue`, `Total Profit`, `Profit Margin %`, `Discount %`; title "Country summary (USD)" | right of the map, top |
+| Text box | "What the map shows": 67.0% of revenue comes from outside Europe (United States, Australia, Canada); the United States has the largest revenue, 27.8 M USD; Canada has the best margin (46.8%) with almost no discount (1.0%), Australia the lowest margin (31.8%) with the highest discount (16.2%) | right of the map, below the table |
+
+Clicking a bubble filters the table to that country; hovering shows revenue, profit and margin. The numbers on this page are the same as `country` in `reports/key_numbers.json`.
 
 The rest of this guide rebuilds the same dashboard in Power BI Desktop from the star schema, which takes about 45 minutes (Windows, free version).
 

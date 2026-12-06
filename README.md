@@ -7,9 +7,11 @@ I clean the Kaggle "Bike Sales in Europe" dataset with Python, analyse revenue, 
 - Dataset: [Bike Sales in Europe](https://www.kaggle.com/datasets/sadiqshah/bike-sales-in-europe) by Sadiq Shah on Kaggle, file `Sales.csv` (113,036 rows, 18 columns). The licence on Kaggle is listed as "Unknown"; the copy in `data/raw/` is only here so the project can be reproduced for the course.
 - Report: [reports/Project_Report_Sarp_Kaya.pdf](reports/Project_Report_Sarp_Kaya.pdf)
 - Slides: [reports/presentation.pptx](reports/presentation.pptx)
-- Power BI dashboard: built in the Power BI service; "Publish to web" is disabled on the university account, so it is shared as a [PDF export](powerbi/bike_sales_dashboard.pdf) (build steps in [powerbi/BUILD_GUIDE.md](powerbi/BUILD_GUIDE.md))
+- Power BI dashboard: built in the Power BI service; "Publish to web" is disabled on the university account, so it is shared as a [PDF export](powerbi/bike_sales_dashboard.pdf) with two pages, Overview and World Map (build steps in [powerbi/BUILD_GUIDE.md](powerbi/BUILD_GUIDE.md))
 
 ![Power BI dashboard](reports/figures/16_powerbi_dashboard.png)
+
+![Power BI world map page](reports/figures/17_powerbi_world_map.png)
 
 ## How to run
 
